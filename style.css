@@ -1,0 +1,88 @@
+body{
+    display: flex;
+    flex-direction: column;
+    height: 90vh;
+    align-items: center;
+    justify-content: center;
+}
+
+h1{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    margin-bottom: 400px;
+}
+
+#login-box{
+ position: absolute;
+    height: 300px;
+    width:300px;
+    box-shadow:0px 0px 30px 10px gray ;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+
+#login-box > input{
+    height: 30px;
+    border-radius: 6px;
+    border: solid gray 1px;
+    margin-block: 10px;
+}
+
+#login-box > #name{
+    margin-top: 50px;
+}
+
+#login-box > #btn{
+    margin-top:25px ;
+    width: 100px;
+    height: 30px;
+    background-color: rgb(1, 1, 193);
+    border: none;
+    border-radius: 8px;
+    font-size: 20px;
+    color: white;
+}
+#btn-icon{
+    rotate: 25deg;
+}
+
+#main-box{
+    position: absolute;
+    pointer-events:none;
+    opacity: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#cng-btn{
+    height: 30px;
+    width: 100px;
+    margin-top: 25px;
+    background-color: blue;
+    border: none;
+    border-radius: 8px;
+    color: white;
+}
+
+#upt{
+ height: 30px;
+ width: 200px;
+ border-radius: 10px;
+ border:solid gray 1px;
+ padding: 5px;
+}
+
+#dlt-btn{
+    margin-top:70%;
+    position: absolute;
+    background-color: red;
+    border: none;
+    border-radius: 10px;
+    width: 150px;
+    height: 30px;
+    color: white ;
+}
